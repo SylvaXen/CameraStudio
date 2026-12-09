@@ -1,0 +1,13 @@
+name: CameraStudio
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test shared core on macOS
+        run: swift test --package-path CameraStudio/Packages/CameraStudioCore
+      - name: Build native Mac app
+        run: xcodebuild -project CameraStudio/CameraStudio.xcodeproj -scheme CameraStudioMac -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO build
+      - name: Build iPad app and shared modules
+        run: xcodebuild -project CameraStudio/CameraStudio.xcodeproj -scheme CameraStudioiPad -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "start",
+    "title": "Quick Start",
+    "icon": "sparkles",
+    "topics": [
+      {"title":"Open, edit, and export", "body": "Open a photo with the folder button. In Edit, start with exposure and white balance, then crop or retouch as needed. Choose Export Photo… to select a format and save location."},
+      {"title":"Find your editing tools", "body": "On Mac and wide iPad layouts, switch tools on the left and adjust their settings on the right. On a narrow screen, use the sliders button at the bottom to show the tool panel, then switch tools at the top of that panel."},
+      {"title":"Resume your edits", "body": "The library stores copies of your originals alongside your edits. Reopen a photo from the library to continue. Export creates a separate edited image."}
+    ]
+  },
+  {
+    "id": "library",
+    "title": "Import & Library",
+    "icon": "photo.stack",
+    "topics": [
+      {"title":"Open photos on Mac", "body": "Choose File → Open Local Photos… or use the folder button to select one or more images. You can also use Open With in Finder. RAW support depends on whether your system can decode the format."},
+      {"title":"Open photos on iPhone or iPad", "body": "Tap the folder button, choose Choose from Photos or Open from Files, and select one or more images."},
+      {"title":"Browse and close photos", "body": "Open Library to browse imports, or use the filmstrip and previous or next buttons. The × on a tab closes one photo. The button at the end of the tab bar closes all photos. You can reopen them from the library."}
+    ]
+  },
+  {
+    "id": "canvas",
+    "title": "Canvas & Crop",
+    "icon": "crop",
+    "topics": [
+      {"title":"Zoom and inspect details", "body": "Use the minus and plus buttons above the canvas to zoom in steps. The current percentage appears between them. Fit to Window shows the whole photo. Drag to pan when zoomed in, or pinch to zoom."},
+      {"title":"Crop, rotate, and straighten", "body": "Choose Crop above the canvas and drag out an area on the photo. Pick an aspect ratio, rotate 90° clockwise, flip horizontally, or fine-tune Straighten. Choose Apply to keep the crop or Cancel to discard this crop operation."},
+      {"title":"Compare and undo edits", "body": "Compare Original above the canvas switches between the original and edited views. Use the undo and redo buttons at the top of the tool panel. To start over, select Reset All Adjustments from the Edit panel’s ellipsis menu."}
+    ]
+  },
+  {
+    "id": "tone",
+    "title": "Tone, Curves & HDR",
+    "icon": "sun.max",
+    "topics": [
+      {"title":"Adjust brightness and contrast", "body": "In Edit → Tone, use the histogram to check brightness. Exposure adjusts the whole image. Contrast, midtones, highlights, and shadows let you adjust those ranges. Open Whites and Blacks to fine-tune the brightest and darkest tones. Start with Auto or switch to Black & White."},
+      {"title":"Drag directly on the curve", "body": "In Point Curve, select RGB or an individual color channel, then drag on the graph to place or move part of the curve. Delete removes the selected interior point. The reset button restores the current curve. The fifth icon selects the SDR/HDR curve."},
+      {"title":"Set HDR limits and preview SDR", "body": "Under HDR and SDR, choose Off, Full, or a limit of +1 to +4 EV above reference white. Open SDR Settings and turn on Preview for SDR Display to adjust brightness, contrast, clarity, highlights, shadows, whites, and highlight saturation. JPEG export uses these SDR settings."}
+    ]
+  },
+  {
+    "id": "color",
+    "title": "Color, Detail & Optics",
+    "icon": "paintpalette",
+    "topics": [
+      {"title":"Correct white balance and color", "body": "In Edit → Color, select a profile and a white balance. Adjust temperature and tint by hand, or use the eyedropper to sample a neutral area. Vibrance and saturation adjust color across the image."},
+      {"title":"Target specific colors", "body": "Use Color Mixer to edit hue, saturation, or luminance by color range. In Point Color, sample the photo and adjust the color and its range. Color Grading uses wheels to tint shadows, midtones, and highlights."},
+      {"title":"Sharpen and correct optics", "body": "Under Detail, adjust sharpening, luminance and color noise, clarity, dehaze, and vignetting. In the separate Optics section, enable chromatic aberration reduction or lens correction, then adjust the amount or distortion."}
+    ]
+  },
+  {
+    "id": "portrait",
+    "title": "Portrait",
+    "icon": "person.crop.circle",
+    "topics": [
+      {"title":"Apply a natural starting point", "body": "In Edit → Portrait, choose Natural Retouch to apply a starting set of values, then fine-tune them for the photo. Reset Portrait clears this group of adjustments."},
+      {"title":"Fine-tune skin and face details", "body": "Adjust skin smoothing, brightness, warmth, redness, shine, and under-eye shadows individually. You can also brighten and define eyes, whiten teeth, or enhance lip color. Face detection runs on the device. The panel tells you if it cannot find an editable face."}
+    ]
+  },
+  {
+    "id": "retouch",
+    "title": "Retouch & Masks",
+    "icon": "eraser",
+    "topics": [
+      {"title":"Remove, heal, or clone", "body": "In Heal, choose Remove to fill spots or small distractions, Heal to match a source texture to the nearby tones, or Clone to copy texture. Pick a source with Choose Texture Source, or paint on the photo to sample nearby texture automatically."},
+      {"title":"Set brush size and inspect strokes", "body": "Choose a size dot, drag the slider, or enter a custom value from 1 to 100. Feather softens the edge. Flow controls the strength of each stroke. Detect Object can extend the effect to a detected object. Use Show Overlay to inspect coverage, and use the trash button beside a stroke to delete it."},
+      {"title":"Adjust part of a photo", "body": "In Masks, select Subject, Sky, Background, Brush, Linear Gradient, or Radial Gradient. More Masks includes object, color range, luminance, depth, and people masks. Paint with a brush or drag a gradient, then adjust local exposure, contrast, or saturation. You can show the overlay, erase strokes, or invert the mask."}
+    ]
+  },
+  {
+    "id": "presets",
+    "title": "Presets",
+    "icon": "square.stack",
+    "topics": [
+      {"title":"Apply a built-in look", "body": "Open Presets → Built-In and choose a thumbnail. Adjust its strength to taste. Clear Preset removes the built-in look from the current photo."},
+      {"title":"Create and update custom presets", "body": "In Presets → Custom, set a base style and the tone, color, and detail settings you want. Name it and choose Save Preset. Select an existing preset to update it or save a separate preset."},
+      {"title":"Import or share a preset", "body": "Choose Import Presets… and select a CameraStudio JSON preset. Use the share icon beside a saved preset to export it and import it into CameraStudio on another device."}
+    ]
+  },
+  {
+    "id": "export",
+    "title": "Photo Info & Export",
+    "icon": "square.and.arrow.up",
+    "topics": [
+      {"title":"Find EXIF and other metadata", "body": "Open Photo Info to read EXIF, TIFF, GPS, or IPTC fields available in the photo. Search by field name, tag key, or value, such as ISO or the capture date."},
+      {"title":"Choose a format and metadata policy", "body": "Select Export Photo… and choose JPEG, PNG, TIFF, or HEIC where supported. JPEG and HEIC have a quality control. You can retain capture metadata, remove GPS only, or strip source metadata."},
+      {"title":"Configure and preview a capture banner", "body": "Turn on Add Capture Info Banner. Preview a light, dark, or minimal style and choose the top or bottom position. Add a custom title if desired, and use Visible Fields to select camera, lens, exposure, or date. The banner text becomes part of the exported image and is independent of metadata settings."},
+      {"title":"Save the exported photo", "body": "Review the preview, select Export, then choose the filename and location in the system save dialog. The photo and its edits remain available in the library."}
+    ]
+  },
+  {
+    "id": "camera",
+    "title": "Nikon & Camera Photos",
+    "icon": "camera",
+    "topics": [
+      {"title":"Connect a Nikon camera", "body": "Connect the camera with a USB cable that supports data, and switch it on. If the camera offers a USB mode setting, choose MTP/PTP. Open Device Manager, choose Connect, then wait for the connected status and the card to load."},
+      {"title":"Browse and import photos from the card", "body": "Open Camera Photos from Library or Browse Camera Photos from Device Manager. Search by filename, filter by RAW or JPEG, and select photos before choosing Import Selected. Import keeps the originals on the card."},
+      {"title":"Manage transfers and card storage", "body": "Device Manager can import the latest photo, follow newly imported photos, and retry failed transfers. If the camera supports deleting single files, you can permanently delete unlocked photos from the card after confirming. Disconnect from Device Manager when finished."}
+    ]
+  },
+  {
+    "id": "workspace",
+    "title": "Workspace & Shortcuts",
+    "icon": "sidebar.right",
+    "topics": [
+      {"title":"Change language and appearance", "body": "On Mac, choose Language or Appearance from View. On iPhone and iPad, find these options under the toolbar’s ellipsis. Choose Light, Dark, or Follow System."},
+      {"title":"Show the panels you need", "body": "Use View or the ellipsis menu to show rulers, the filmstrip, or the library sidebar. The panel icon or View → Show Tool Panel on Mac toggles the adjustment panel. The library sidebar appears when the window is wide enough."},
+      {"title":"Mac keyboard shortcuts", "body": "⌘O opens local photos, ⇧⌘W closes all photos, and ⇧⌘E exports a photo.\n⌘Z undoes edits, ⇧⌘Z redoes them, and R toggles canvas crop.\n⌥⌘I toggles the tool panel, and ⌘R toggles rulers."}
+    ]
+  }
+]

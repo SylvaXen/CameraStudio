@@ -1,0 +1,538 @@
+跟随系统	System Default	システム設定に従う
+语言	Language	言語
+%@ 导入	Imported %@	読み込み日：%@
+%@ 张照片 · 原图缩略图	Photos: %@ · Original thumbnails	写真 %@ 枚 · 元画像サムネイル
+%@ 数值	%@ value	%@ の値
+2× 适合比例	2× Fit	フィットの 2 倍
+4× 适合比例	4× Fit	フィットの 4 倍
+8× 适合比例	8× Fit	フィットの 8 倍
+EXIF 像素宽度	EXIF Pixel Width	EXIF ピクセル幅
+EXIF 像素高度	EXIF Pixel Height	EXIF ピクセル高
+EXIF 拍摄参数	EXIF Capture Settings	EXIF 撮影設定
+EXIF 镜头与辅助信息	EXIF Lens & Auxiliary Data	EXIF レンズと補助情報
+GPS UTC 时间	GPS UTC Time	GPS UTC 時刻
+GPS 定位	GPS Location	GPS 位置情報
+GPS 日期	GPS Date	GPS 日付
+IPTC 内容与版权	IPTC Content & Copyright	IPTC 内容と著作権
+JPEG · sRGB · 质量 92%	JPEG · sRGB · 92% quality	JPEG · sRGB · 品質 92%
+RGB 直方图	RGB Histogram	RGB ヒストグラム
+TIFF 相机与版权	TIFF Camera & Copyright	TIFF カメラと著作権
+上一张	Previous Photo	前の写真
+下一张	Next Photo	次の写真
+不保留来源元数据	Strip Source Metadata	元のメタデータを削除
+东西经	Longitude Ref.	東経・西経
+中性	Neutral	ニュートラル
+中性色	Neutrals	中間色
+中间调 Gamma	Midtone Gamma	中間調ガンマ
+中间调	Midtones	中間調
+亮度 / 对比度	Brightness / Contrast	明るさ / コントラスト
+亮度	Brightness	明るさ
+亮部	Light Tones	明部
+仅移除 GPS 标签，IPTC 地名文字仍保留。	Removes GPS tags. IPTC place names are preserved.	GPS タグを削除します。IPTC の地名は保持します。
+从一张照片开始	Start with a Photo	写真を開く
+位深	Bit Depth	ビット深度
+作者	Creator	作成者
+保存失败	Save Failed	保存できませんでした
+保持亮度	Preserve Luminosity	輝度を維持
+保留拍摄信息（含 GPS）	Keep Metadata and GPS	メタデータと GPS を保持
+保留拍摄信息，移除 GPS	Keep Metadata, Remove GPS	GPS のみ削除
+修改时间	Modified At	更新日時
+修改照片	Develop	現像
+像素宽度	Pixel Width	ピクセル幅
+像素高度	Pixel Height	ピクセル高
+元数据	Metadata	メタデータ
+光圈	Aperture	絞り
+光学	Optics	光学補正
+光线	Light	ライト
+全图散景模糊	Full-image Lens Blur	画像全体のレンズぼかし
+全部照片	All Photos	すべての写真
+关键词	Keywords	キーワード
+关闭	Off	オフ
+内置 3D LUT	Built-in 3D LUT	内蔵 3D LUT
+内置 LUT	Built-in LUT	内蔵 LUT
+冷调	Cool	クール
+应用黑白	Apply Black & White	白黒を適用
+半径	Radius	半径
+南北纬	Latitude Ref.	北緯・南緯
+原图 · %@ × %@	Original · %@ × %@	元画像 · %@ × %@
+原图	Original	元画像
+原图对比	Compare Original	元画像と比較
+双击参数名恢复默认值	Double-click the name to reset	項目名をダブルクリックしてリセット
+反相	Invert	階調の反転
+取消	Cancel	キャンセル
+可选颜色	Selective Color	特定色域の選択
+图像处理或 JPEG 编码失败	Image processing or JPEG encoding failed.	画像処理または JPEG のエンコードに失敗しました。
+图像描述	Image Description	画像の説明
+图库	Library	ライブラリ
+垂直翻转	Flip Vertically	垂直方向に反転
+基础调整	Basic Adjustments	基本補正
+处理软件	Software	ソフトウェア
+好	OK	OK
+完整画面	Full Image	画像全体
+对比度	Contrast	コントラスト
+导出 JPEG	Export JPEG	JPEG を書き出す
+导出不能覆盖项目原图或配方，请选择其他位置	Choose an export location outside the project.	プロジェクトの外に書き出してください。
+导出中…	Exporting…	書き出し中…
+导出设置	Export Settings	書き出し設定
+导航器	Navigator	ナビゲーター
+尚未打开照片	No Photo Open	写真が開かれていません
+工作空间	Working Space	作業用色空間
+左侧位置	Left Position	左端の位置
+左侧图库	Library Sidebar	ライブラリのサイドバー
+已闪光	Fired	発光あり
+序列号	Serial Number	シリアル番号
+应用	Apply	適用
+底部胶片条	Filmstrip	フィルムストリップ
+开启	On	オン
+强度	Amount	適用量
+当前预览的 RGB 直方图	RGB histogram of the current preview	プレビューの RGB ヒストグラム
+影调范围	Tone Range	階調範囲
+快门时间	Shutter Speed	シャッター速度
+所有者	Owner	所有者
+手动修正红蓝色边	Adjust red and blue color fringing	赤と青の色収差を手動補正
+手动光学校正	Manual Optics Correction	手動光学補正
+打开	Open	開く
+打开图片…	Open Photos…	写真を開く…
+打开本地图片	Open Local Photos	ローカルの写真を開く
+打开本地图片…	Open Local Photos…	ローカルの写真を開く…
+打开本地照片，进行非破坏性调整	Open a local photo to edit it non-destructively.	ローカルの写真を開いて非破壊編集を始めます。
+拍摄亚秒	Capture Subseconds	撮影時刻の小数秒
+拍摄时区偏移	Capture Time Offset	撮影時の時差
+拍摄时间	Capture Time	撮影日時
+拖动选框或四角	Drag the frame or its corners	枠または四隅をドラッグ
+按当前预览建议曝光	Suggest exposure from the current preview	プレビューに基づいて露光量を調整
+搜索字段或值	Search Fields or Values	項目名または値を検索
+摄影与后期	Photo Editor	写真編集
+撤销 ⌘Z	Undo ⌘Z	取り消す ⌘Z
+操作未完成	Action Incomplete	操作を完了できませんでした
+效果	Effects	効果
+散景半径 px	Blur Radius (px)	ぼかし半径 (px)
+数值	Value	値
+数字化时区偏移	Digitization Time Offset	デジタル化時の時差
+数字化时间	Digitized At	デジタル化日時
+文件	File	ファイル
+文件大小	File Size	ファイルサイズ
+断开模拟相机	Disconnect Mock Camera	模擬カメラを切断
+方向代码	Orientation	画像の向き
+无法打开项目	Could Not Open Project	プロジェクトを開けません
+无法读取图像，请选择系统支持的 JPEG 或 RAW 图像	Could not read the image. Choose a supported JPEG or RAW file.	画像を読み込めません。対応する JPEG または RAW を選択してください。
+时区偏移	Time Zone Offset	タイムゾーンの時差
+明度	Lightness	明度
+显示/隐藏左侧图库（宽窗口）	Toggle Library Sidebar (wide windows)	ライブラリの表示・非表示（幅の広いウインドウ）
+显示/隐藏胶片条	Toggle Filmstrip	フィルムストリップの表示・非表示
+显示左侧图库	Show Library Sidebar	ライブラリのサイドバーを表示
+显示底部胶片条	Show Filmstrip	フィルムストリップを表示
+暖调胶片	Warm Film	暖色フィルム
+暗角	Vignette	周辺光量
+暗部	Dark Tones	暗部
+曝光 EV	Exposure EV	露光量 EV
+曝光	Exposure	露光量
+曝光模式	Exposure Mode	露出モード
+曝光程序	Exposure Program	露出プログラム
+曝光补偿	Exposure Compensation	露出補正
+曲线	Curves	トーンカーブ
+曲线控制点 %@	Curve Point %@	カーブの制御点 %@
+未知错误	Unknown Error	不明なエラー
+未选择照片	No Photo Selected	写真が選択されていません
+未闪光	Did Not Fire	発光なし
+机身序列号	Body Serial Number	ボディのシリアル番号
+标题	Title	タイトル
+格式	Format	フォーマット
+模拟拍摄	Simulate Capture	撮影をシミュレート
+模拟相机	Mock Camera	模擬カメラ
+正在保存…	Saving…	保存中…
+正在读取配方…	Loading Adjustments…	調整を読み込み中…
+比例	Aspect Ratio	縦横比
+水平翻转	Flip Horizontally	水平方向に反転
+没有可读取的元数据	No Readable Metadata	読み取り可能なメタデータがありません
+洋红 ↔ 绿色	Magenta ↔ Green	マゼンタ ↔ 緑
+洋红	Magenta	マゼンタ
+测光模式	Metering Mode	測光モード
+浓度	Density	濃度
+海拔	Altitude	標高
+海拔基准	Altitude Reference	標高の基準
+淡褪	Faded	フェード
+渐变映射	Gradient Map	グラデーションマップ
+滤镜红色	Filter Red	フィルターの赤
+滤镜绿色	Filter Green	フィルターの緑
+滤镜蓝色	Filter Blue	フィルターの青
+焦距	Focal Length	焦点距離
+照片信息	Photo Info	写真情報
+照片滤镜	Photo Filter	レンズフィルター
+版权	Copyright	著作権
+白场	White Point	白色点
+白场必须大于黑场	The white point must be above the black point.	白色点は黒色点より大きくしてください。
+白平衡模式	White Balance Mode	ホワイトバランスモード
+白色	Whites	白色
+直方图	Histogram	ヒストグラム
+相机厂商	Camera Make	カメラメーカー
+相机型号	Camera Model	カメラ機種
+相机尚未连接	Camera is disconnected.	カメラが接続されていません。
+相机所有者	Camera Owner	カメラの所有者
+相机文件不存在	Camera file was not found.	カメラ上のファイルが見つかりません。
+等效 35mm 焦距	35mm Equivalent	35mm 換算焦点距離
+红 ← 红	Red ← Red	赤 ← 赤
+红 ← 绿	Red ← Green	赤 ← 緑
+红 ← 蓝	Red ← Blue	赤 ← 青
+红色	Reds	レッド
+红色权重	Red Weight	赤の比重
+红色通道缩放	Red Channel Scale	赤チャンネルの倍率
+纬度	Latitude	緯度
+线性 sRGB	Linear sRGB	リニア sRGB
+细节	Detail	ディテール
+经度	Longitude	経度
+绿 ← 红	Green ← Red	緑 ← 赤
+绿 ← 绿	Green ← Green	緑 ← 緑
+绿 ← 蓝	Green ← Blue	緑 ← 青
+绿色	Greens	グリーン
+绿色权重	Green Weight	緑の比重
+编辑	Edit	編集
+编辑已保存	Edits Saved	調整を保存しました
+编辑配方无效或版本不受支持	The edit recipe is invalid or its version is unsupported.	編集レシピが無効か、対応していないバージョンです。
+编辑面板	Edit Panel	編集パネル
+缩放相对于适合窗口；双击切换缩放，放大后拖动画面	Zoom relative to Fit. Double-click to zoom, then drag to pan.	フィット表示を基準に拡大します。ダブルクリックで切り替え、拡大中はドラッグで移動できます。
+自动	Auto	自動
+自动曝光	Auto Exposure	自動露光量
+自然饱和度	Vibrance	自然な彩度
+色彩	Color	カラー
+色彩平衡	Color Balance	カラーバランス
+色彩空间代码	Color Space Code	色空間コード
+色彩配置	Color Profile	カラープロファイル
+色温偏移	Temperature Shift	色温度の補正
+色相 / 饱和度	Hue / Saturation	色相 / 彩度
+色相 °	Hue °	色相 °
+色调分离	Posterize	ポスタリゼーション
+色阶	Levels	レベル補正
+色阶数	Number of Levels	階調数
+蓝 ← 红	Blue ← Red	青 ← 赤
+蓝 ← 绿	Blue ← Green	青 ← 緑
+蓝 ← 蓝	Blue ← Blue	青 ← 青
+蓝色	Blues	ブルー
+蓝色权重	Blue Weight	青の比重
+蓝色通道缩放	Blue Channel Scale	青チャンネルの倍率
+裁剪	Crop	切り抜き
+裁剪与旋转	Crop & Rotate	切り抜きと回転
+裁剪与旋转（R）	Crop & Rotate (R)	切り抜きと回転 (R)
+裁剪区域超出图像	Crop extends beyond the image.	切り抜き範囲が画像の外にあります。
+裁剪宽度	Crop Width	切り抜きの幅
+裁剪角 %@	Crop Corner %@	切り抜き枠の角 %@
+裁剪高度	Crop Height	切り抜きの高さ
+视图选项	View Options	表示オプション
+说明	Caption	キャプション
+调整	Adjustments	調整
+跟随最新照片	Follow Latest Photo	最新の写真を自動選択
+输入白场	Input White Point	入力白色点
+输入黑场	Input Black Point	入力黒色点
+输出 %@ × %@	Output %@ × %@	出力 %@ × %@
+输出白场	Output White Point	出力白色点
+输出黑场	Output Black Point	出力黒色点
+边缘保留	Edge Preservation	エッジを保持
+连接模拟相机	Connect Mock Camera	模擬カメラを接続
+适合	Fit	フィット
+适合窗口	Fit to Window	ウインドウに合わせる
+通道混合器	Channel Mixer	チャンネルミキサー
+配方保存失败：	Could not save adjustments: 	調整を保存できませんでした：
+配方已载入	Adjustments Loaded	調整を読み込みました
+配方读取失败	Could Not Load Adjustments	調整を読み込めませんでした
+重做 ⇧⌘Z	Redo ⇧⌘Z	やり直す ⇧⌘Z
+重置参数	Reset Adjustment	調整をリセット
+重试失败传输	Retry Failed Transfers	失敗した転送を再試行
+锐化	Sharpening	シャープ
+镜头厂商	Lens Make	レンズメーカー
+镜头型号	Lens Model	レンズ機種
+镜头序列号	Lens Serial Number	レンズのシリアル番号
+镜头模糊	Lens Blur	レンズぼかし
+镜头模糊（全图）	Lens Blur (Full Image)	レンズぼかし（画像全体）
+镜头规格	Lens Specifications	レンズ仕様
+闪光灯	Flash	フラッシュ
+阈值	Threshold	しきい値
+阴影	Shadows	シャドウ
+阴影提亮	Shadow Lift	シャドウを持ち上げる
+阴影红色	Shadow Red	シャドウの赤
+阴影绿色	Shadow Green	シャドウの緑
+阴影蓝色	Shadow Blue	シャドウの青
+降噪	Noise Reduction	ノイズ軽減
+降噪强度	Noise Reduction Amount	ノイズ軽減量
+青色 ↔ 红色	Cyan ↔ Red	シアン ↔ 赤
+青色	Cyans	シアン
+顶部位置	Top Position	上端の位置
+项目清单或原图路径无效	The project index or original image path is invalid.	プロジェクトの索引または元画像のパスが無効です。
+顺时针旋转 90°	Rotate 90° Clockwise	時計回りに 90° 回転
+顺时针旋转次数	Clockwise Quarter Turns	時計回りの 90° 回転回数
+颜色查找	Color Lookup	カラールックアップ
+颜色范围	Color Range	色域
+饱和度	Saturation	彩度
+高光	Highlights	ハイライト
+高光保留	Highlight Recovery	ハイライトの保持
+高光红色	Highlight Red	ハイライトの赤
+高光绿色	Highlight Green	ハイライトの緑
+高光蓝色	Highlight Blue	ハイライトの青
+黄色 ↔ 蓝色	Yellow ↔ Blue	黄 ↔ 青
+黄色	Yellows	イエロー
+黑场	Black Point	黒色点
+黑白	Black & White	白黒
+黑白权重不能全部为零	At least one black-and-white channel weight must be above zero.	白黒のチャンネルの比重は少なくとも 1 つをゼロより大きくしてください。
+黑色	Blacks	黒色
+不支持的算法或版本：	Unsupported algorithm or version: 	対応していないアルゴリズムまたはバージョン：
+参数超出范围：	Parameter out of range: 	パラメータが範囲外です：
+暂不支持项目版本 	Unsupported project version: 	対応していないプロジェクトバージョン：
+二进制数据（%@ 字节）	Binary data (%@ bytes)	バイナリデータ（%@ バイト）
+%@ 秒	%@ s	%@ 秒
+%@（%@）	%@ (%@)	%@（%@）
+关闭照片标签	Close Photo Tab	写真のタブを閉じる
+关闭所有照片	Close All Photos	すべての写真を閉じる
+关闭 %@	Close %@	%@ を閉じる
+历史记录	History	履歴
+显示标尺	Show Rulers	定規を表示
+缩放	Zoom	ズーム
+会话起点	Session Start	セッション開始
+编辑步骤	Edit Step	編集ステップ
+%@ 张照片	Photos: %@	写真 %@ 枚
+显示照片信息	Show Photo Info	写真情報を表示
+隐藏照片信息	Hide Photo Info	写真情報を非表示
+查看照片	View Photo	写真を表示
+JPEG 编码失败	JPEG encoding failed.	JPEG のエンコードに失敗しました。
+%@ 笔划	%@ stroke	%@ ストローク
+上限	Upper bound	上限
+下限	Lower bound	下限
+主体	Subject	被写体
+人物	People	人物
+从照片取样	Sample neutral from photo	写真からニュートラルを採取
+仿制	Clone	コピースタンプ
+优化	Refine	微調整
+修复	Heal	修復
+修复方式	Retouch mode	修復モード
+全局	Global	全体
+全部	All	すべて
+减少杂色	Color Noise Reduction	カラーノイズ軽減
+删除	Delete	削除
+删除色差	Reduce Chromatic Aberration	色収差を軽減
+删除蒙版	Delete Mask	マスクを削除
+单击一次	One Click	ワンクリック
+压缩亮部以保留细节，输出仍为 SDR	Compress highlights for more detail in SDR output	ハイライトを圧縮して SDR 出力の階調を保つ
+原照设置	As Shot	撮影時の設定
+去除瑕疵	Blemish Removal	シミ除去
+去除薄雾	Dehaze	かすみの除去
+取消裁剪	Cancel Crop	切り抜きをキャンセル
+可视化深度	Visualize Depth	深度を表示
+启用镜头校正	Enable Lens Correction	レンズ補正を有効にする
+噪点消除	Noise Reduction	ノイズ軽減
+圆形	Round	円形
+在曲线图上拖动调整，按 Delete 删除所选内部点	Drag the curve. Press Delete to remove the selected interior point.	カーブをドラッグします。Delete キーで選択した内側の制御点を削除します。
+在照片上指定区域	Select an area on the photo	写真上で範囲を指定
+在照片上涂抹，使用邻近纹理修复	Paint on the photo to retouch with nearby texture	写真をなぞり、周囲の質感で修復
+复古	Vintage	ビンテージ
+多边形	Polygon	多角形
+大小	Size	サイズ
+天空	Sky	空
+对象	Object	オブジェクト
+平衡	Balance	バランス
+彩色	Color	カラー
+径向渐变	Radial Gradient	円形グラデーション
+快速操作	Quick Actions	クイック操作
+手动焦点范围	Manual Focus Range	手動の焦点範囲
+手动畸变	Manual Distortion	手動のゆがみ補正
+按位置与颜色估算区域	Estimates the region from position and color	位置と色から範囲を推定
+推荐	Recommended	おすすめ
+撤销照片调整	Undo Photo Adjustment	写真調整を取り消す
+擦除	Erase	消去
+散景增强	Bokeh Boost	ボケの強調
+旅行	Travel	旅行
+日光	Daylight	昼光
+明亮度	Luminance	輝度
+明亮度范围	Luminance Range	輝度範囲
+显示叠加	Show Overlay	オーバーレイを表示
+显示工具面板	Show Tool Panel	ツールパネルを表示
+显示更多	Show More	さらに表示
+晕影	Vignette	周辺光量
+柔和	Soft	ソフト
+检测对象	Detect Object	オブジェクトを検出
+椭圆	Oval	楕円
+模糊	Blur	ぼかし
+模糊量	Blur Amount	ぼかし量
+橙色	Orange	オレンジ
+流量	Flow	流量
+深度范围	Depth Range	深度範囲
+混合	Blending	ブレンド
+混色器	Color Mixer	カラーミキサー
+清晰度	Clarity	明瞭度
+清除取样	Clear Sample	サンプルを消去
+清除预设	Clear Preset	プリセットを解除
+点曲线	Point Curve	ポイントカーブ
+点颜色	Point Color	ポイントカラー
+焦外成像	Bokeh Shape	ボケの形状
+照片不含深度数据	Photo has no depth data	写真に深度データがありません
+照片深度	Photo Depth	写真の深度
+猫眼	Cat Eye	口径食
+环形	Ring	リング
+瑕疵	Blemishes	シミ
+生活方式	Lifestyle	ライフスタイル
+画布裁剪	Crop on Canvas	キャンバスで切り抜く
+画笔	Brush	ブラシ
+画笔大小	Brush Size	ブラシサイズ
+画笔大小 %@	Brush size %@	ブラシサイズ %@
+白平衡	White Balance	ホワイトバランス
+移除	Remove	除去
+类别	Category	カテゴリ
+紫色	Purple	パープル
+纹理	Texture	テクスチャ
+线性渐变	Linear Gradient	線形グラデーション
+羽化	Feather	ぼかし
+聚焦	Focus	ピント
+背景	Background	背景
+自动光线和颜色	Auto Light and Color	ライトとカラーを自動調整
+色差校正量	Fringing Correction	色収差補正量
+色温	Temperature	色温度
+色相	Hue	色相
+色调	Tint	色かぶり補正
+范围	Range	範囲
+蒙版	Masks	マスク
+辉光	Glow	グロー
+近端	Near Bound	手前側
+远端	Far Bound	奥側
+选择焦点	Choose Focus Point	焦点を選択
+选择照片中的颜色	Pick a Color in the Photo	写真の色を選択
+选择纹理来源	Choose Texture Source	質感の参照元を選択
+通透	Clear	クリア
+配置文件	Profile	プロファイル
+重做照片调整	Redo Photo Adjustment	写真調整をやり直す
+重新取样	Resample	再サンプリング
+重置所有调整	Reset All Adjustments	すべての調整をリセット
+重置曲线	Reset Curve	カーブをリセット
+SDR／HDR 曲线	SDR / HDR Curve	SDR／HDR カーブ
+外观	Appearance	外観
+浅色	Light	ライト
+深色	Dark	ダーク
+设备管理	Device Manager	デバイス管理
+Nikon USB 相机	Nikon USB Camera	Nikon USB カメラ
+正在读取存储卡目录	Reading the memory card catalog	メモリーカードのファイル一覧を読み込み中
+正在搜索 Nikon 相机	Looking for a Nikon camera	Nikon カメラを検索中
+取消连接	Cancel Connection	接続をキャンセル
+导入卡上最新照片	Import Latest Photo from Card	カードから最新の写真を読み込む
+使用 USB 数据线连接并打开相机。如有 USB 模式设置，请选择 MTP/PTP。	Connect and turn on the camera using a USB data cable. If a USB mode is available, choose MTP/PTP.	USB データケーブルで接続し、カメラの電源を入れてください。USB モードの設定がある場合は MTP/PTP を選択してください。
+请在系统设置中允许读取 USB 相机照片	Allow access to photos on the USB camera in system settings	システム設定で USB カメラの写真へのアクセスを許可してください
+相机存储卡上没有可导入的照片	No new photos are available on the camera card	カメラのカードに読み込める新しい写真がありません
+未能从相机接收完整照片	The complete photo could not be received from the camera	カメラから写真を完全に転送できませんでした
+未连接	Disconnected	未接続
+正在连接	Connecting	接続中
+已连接	Connected	接続済み
+正在断开	Disconnecting	切断中
+连接失败	Connection Failed	接続に失敗
+连接	Connect	接続
+断开连接	Disconnect	切断
+完成	Done	完了
+照片传输	Photo Transfers	写真の転送
+等待传输	Waiting	待機中
+正在传输	Transferring	転送中
+传输失败	Transfer Failed	転送に失敗
+暂无传输记录	No transfers yet	転送履歴がありません
+导出照片…	Export Photo…	写真を書き出す…
+导出	Export	書き出す
+文件格式	File Format	ファイル形式
+图像质量	Image Quality	画質
+添加拍摄信息横幅	Add Capture Info Banner	撮影情報バナーを追加
+导出预览	Export Preview	書き出しプレビュー
+横幅预览	Banner Preview	バナーのプレビュー
+显示字段	Visible Fields	表示項目
+拍摄信息横幅示意	Capture Info Banner Example	撮影情報バナーの例
+当前为示意预览。填写自定义标题即可生成横幅。	This is an example. Add a custom title to include the banner.	これはサンプルです。カスタムタイトルを入力するとバナーが追加されます。
+横幅样式	Banner Style	バナースタイル
+横幅位置	Banner Position	バナーの位置
+顶部	Top	上部
+底部	Bottom	下部
+极简	Minimal	ミニマル
+自定义标题（可选）	Custom Title (Optional)	カスタムタイトル（任意）
+曝光参数	Exposure Settings	露出設定
+拍摄日期	Capture Date	撮影日時
+没有可用于横幅的拍摄信息	No capture information available for the banner	バナーに使える撮影情報がありません
+横幅文字仍会写入图像	Banner text will still be visible in the image	バナーの文字は画像に残ります
+照片无法按所选格式编码	The photo could not be encoded in the selected format	選択した形式で写真をエンコードできません
+HDR 上限	HDR Limit	HDR 上限
+HDR 与 SDR	HDR and SDR	HDR と SDR
+影调	Tone	階調
+已有调整	Applied Effects	適用済み効果
+调整选项	Adjustment Options	調整オプション
+白场与黑场	Whites and Blacks	白レベルと黒レベル
+拉直	Straighten	傾き補正
+重置拉直角度	Reset Straighten Angle	傾き補正をリセット
+查看调整结果	Show Edited Photo	編集済みの写真を表示
+更多蒙版	More Masks	その他のマスク
+仅人物	People Only	人物のみ
+完整范围	Full	フル
+SDR 设置	SDR Settings	SDR 設定
+预览 SDR 显示效果	Preview for SDR Display	SDR ディスプレイ向けプレビュー
+高光饱和度	Highlight Saturation	ハイライトの彩度
+钨丝灯	Tungsten	電球
+阴天	Cloudy	曇天
+预设	Presets	プリセット
+颗粒	Grain	粒子
+颜色	Color	カラー
+颜色分级	Color Grading	カラーグレーディング
+风景	Landscape	風景
+高光扩展	Highlight Range	ハイライト範囲
+高级	Advanced	詳細
+鲜艳	Vivid	ビビッド
+隐藏工具面板	Hide Tool Panel	ツールパネルを非表示
+显示蒙版叠加	Show Mask Overlay	マスクオーバーレイを表示
+自动蒙版	Auto Mask	自動マスク
+缩小照片	Zoom Out	縮小
+放大照片	Zoom In	拡大
+缩放比例	Zoom Level	ズーム倍率
+浏览相机照片	Browse Camera Photos	カメラ内の写真を表示
+相机照片	Camera Photos	カメラ内の写真
+搜索文件名	Search Filenames	ファイル名で検索
+从相机永久删除所选照片？	Permanently delete the selected photos from the camera?	選択した写真をカメラから完全に削除しますか？
+永久删除	Delete Permanently	完全に削除
+已选 %@ 张	%@ selected	%@ 枚選択中
+存储卡上没有照片	No Photos on the Memory Card	メモリーカードに写真がありません
+没有匹配的照片	No Matching Photos	一致する写真がありません
+导入所选	Import Selected	選択した写真を読み込む
+受保护的照片	Protected Photo	保護された写真
+已导入	Imported	読み込み済み
+当前设备无法浏览存储卡	This device does not support memory card browsing.	この機器のメモリーカードは閲覧できません。
+相机会话或所选照片已变更，请重新选择	The camera session or photos have changed. Please select again.	カメラの接続または写真が変更されました。選択し直してください。
+请等待所选照片传输完成后再删除	Wait for the photo transfer to finish before deleting.	写真の転送が完了してから削除してください。
+相机或所选照片受到删除保护	The camera or selected photos are protected from deletion.	カメラまたは選択した写真が削除から保護されています。
+相机未能删除全部所选照片	The camera could not delete all selected photos.	カメラで選択した写真の一部を削除できませんでした。
+隐私政策	Privacy Policy	プライバシーポリシー
+使用指南	User Guide	ユーザーガイド
+无法打开使用指南	Unable to Open the User Guide	ユーザーガイドを開けません
+在线隐私政策	Privacy Policy Online	オンラインのプライバシーポリシー
+CameraStudio 在当前设备上处理照片。应用无需账号，不上传照片、拍摄信息或调整记录，也不进行追踪。	CameraStudio processes photos on your device. It requires no account and does not upload photos, capture metadata, or adjustments, or track your activity.	CameraStudio はお使いのデバイスで写真を処理します。アカウントは不要です。写真、撮影情報、調整内容のアップロードや、行動の追跡は行いません。
+USB 和照片访问用于浏览连接的 Nikon 相机及导入照片。图库存储原片副本和调整记录，语言及外观偏好也保存在本机。	USB and photo access let you browse connected Nikon cameras and import photos. Copies of originals, adjustments, and language and appearance preferences are stored on your device.	USB と写真へのアクセスは、接続した Nikon カメラ内の写真の閲覧と読み込みに使用します。原本のコピー、調整内容、言語と外観の設定はお使いのデバイスに保存されます。
+你可以选择导出位置和保留的照片元数据。导出文件可能包含拍摄时间、相机信息或位置。	You can choose the export location and which photo metadata to keep. Exported files may include capture dates, camera information, or location.	書き出し先や残す写真のメタデータを選択できます。書き出したファイルには撮影日時、カメラ情報、位置情報が含まれる場合があります。
+编辑工具	Editing Tools	編集ツール
+人像	Portrait	ポートレート
+自然美颜	Natural Retouch	ナチュラル補正
+重置人像	Reset Portrait	ポートレート補正をリセット
+磨皮	Skin Smoothing	肌をなめらかに
+肤色提亮	Skin Brightening	肌の明るさ
+肤色冷暖	Skin Warmth	肌の色温度
+减淡泛红	Redness Reduction	赤みを抑える
+减弱油光	Shine Reduction	テカリを抑える
+淡化黑眼圈	Under-Eye Shadows	目の下のクマを薄くする
+眼睛提亮	Eye Brightening	目元の明るさ
+眼部清晰度	Eye Definition	目元の鮮明さ
+牙齿去黄	Teeth Whitening	歯を白く
+唇色增强	Lip Color	唇の色を強調
+未检测到可调整的人脸	No Face Detected	補正できる顔が見つかりません
+人像工具在本机定位脸部特征。定位结果只用于当前图像处理，不上传，也不写入图库。	Portrait tools locate facial features on your device. The detection results are used for image processing only and are never uploaded or saved to the library.	ポートレートツールはデバイス上で顔の特徴を検出します。検出結果は写真の処理にのみ使用され、アップロードやライブラリへの保存は行いません。
+从照片图库选择	Choose from Photos	写真ライブラリから選択
+从文件打开	Open from Files	ファイルから開く
+已展开	Expanded	展開済み
+已收起	Collapsed	折りたたみ済み
+内置	Built-In	内蔵
+自定义	Custom	カスタム
+无	None	なし
+导入预设…	Import Presets…	プリセットを読み込む…
+导出预设…	Export Preset…	プリセットを書き出す…
+导出预设 %@	Export Preset %@	プリセット %@ を書き出す
+打开照片后可调整和应用预设	Open a photo to adjust and apply presets	プリセットを調整・適用するには写真を開いてください
+预设名称	Preset Name	プリセット名
+保存预设	Save Preset	プリセットを保存
+更新预设	Update Preset	プリセットを更新
+另存为预设	Save as New Preset	新規プリセットとして保存
+基础风格	Base Style	ベーススタイル
+无法读取 CameraStudio 预设文件	Could not read the CameraStudio preset file.	CameraStudio のプリセットファイルを読み込めません。
+预设名称需为 1 至 80 个字符	Preset names must contain 1 to 80 characters.	プリセット名は1〜80文字で入力してください。
+暂不支持此预设版本	This preset version is unsupported.	このプリセットのバージョンには対応していません。

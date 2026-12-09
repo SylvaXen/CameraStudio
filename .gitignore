@@ -1,0 +1,25 @@
+# Xcode / SwiftPM 生成文件
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcresult/
+*.xcarchive/
+*.ipa
+*.dSYM/
+
+# 本机签名凭据与配置
+*.p8
+*.p12
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+!.env.example
+
+# 本地截图素材与旧界面预览
+/CameraStudio/docs/previews/workbench.png
+/CameraStudio/docs/store-assets/人像示例.png
+/CameraStudio/docs/store-assets/秋日山谷.png
